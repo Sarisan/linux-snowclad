@@ -1,6 +1,6 @@
 #
 # Automatically generated file; DO NOT EDIT.
-# Linux/x86_64 7.3.6 Kernel Configuration
+# Linux/x86_64 7.3.7 Kernel Configuration
 #
 CONFIG_CC_VERSION_TEXT="Debian clang version 22.1.8 (1~deb13u5)"
 CONFIG_GCC_VERSION=0
@@ -5186,9 +5186,6 @@ CONFIG_LOAD_UEFI_KEYS=y
 # CONFIG_IMA is not set
 # CONFIG_IMA_SECURE_AND_OR_TRUSTED_BOOT is not set
 # CONFIG_EVM is not set
-# CONFIG_DEFAULT_SECURITY_SELINUX is not set
-# CONFIG_DEFAULT_SECURITY_SMACK is not set
-# CONFIG_DEFAULT_SECURITY_TOMOYO is not set
 CONFIG_DEFAULT_SECURITY_APPARMOR=y
 # CONFIG_DEFAULT_SECURITY_DAC is not set
 CONFIG_LSM="landlock,lockdown,yama,apparmor,bpf"

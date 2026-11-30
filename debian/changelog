@@ -1,3 +1,9 @@
+linux (7.3.7-1) stable; urgency=low
+
+  * Updated to 7.3.7.
+
+ -- Maria Lisina <sekoohaka.sarisan@gmail.com>  Mon, 30 Nov 2026 16:18:49 +0000
+
 linux (7.3.6-2) stable; urgency=low
 
   * Reviewed security options.
