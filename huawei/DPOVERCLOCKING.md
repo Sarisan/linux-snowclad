@@ -1,6 +1,6 @@
 ## Display Overclocking
 
-You can safely overclock display up to 70 Hz  
+You can safely overclock display up to 70 Hz on MDF-XX/MDG-XX  
 `cmn36b3.bin` is an EDID data containing additional DTD with 70 Hz
 
 First verify this EDID matches your display  
