@@ -1,3 +1,9 @@
+linux (7.3.8-1) stable; urgency=low
+
+  * Updated to 7.3.8.
+
+ -- Maria Lisina <sekoohaka.sarisan@gmail.com>  Sun, 06 Dec 2026 14:36:59 +0000
+
 linux (7.3.7-1) stable; urgency=low
 
   * Updated to 7.3.7.
